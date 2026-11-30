@@ -1,0 +1,204 @@
+text,intent
+what is the time,time
+tell me the time,time
+current time,time
+do you have the time,time
+what time is it,time
+
+what is today's date,date
+tell me the date,date
+what is the date,date
+current date,date
+
+what day is today,day
+which day is it,day
+is it monday,day
+what is the day of the week,day
+
+hello,hello
+hi,hello
+hey,hello
+good morning,hello
+good afternoon,hello
+good evening,hello
+hey jarvis,hello
+
+how are you,feeling
+are you okay,feeling
+how are you doing,feeling
+how is it going,feeling
+
+thank you,thanks
+thanks,thanks
+I appreciate it,thanks
+thanks a lot,thanks
+
+bye,bye
+goodbye,bye
+see you later,bye
+catch you later,bye
+
+exit,exit
+close assistant,exit
+stop listening,exit
+shut down,exit
+go to sleep,exit
+quit,exit
+
+tell me a joke,joke
+make me laugh,joke
+do you know any jokes,joke
+say something funny,joke
+
+what can you do,capabilities
+help me,capabilities
+what are your features,capabilities
+how can you assist me,capabilities
+
+who are you,name
+what is your name,name
+tell me your name,name
+
+what is your version,version
+which version are you running,version
+
+who created you,creator
+who made you,creator
+who is your developer,creator
+who programmed you,creator
+
+what is your purpose,purpose
+why were you created,purpose
+what do you do,purpose
+
+what is your age,age
+how old are you,age
+when were you born,age
+
+what is ai,ai_definition
+define artificial intelligence,ai_definition
+explain ai,ai_definition
+
+what is machine learning,ml_definition
+define machine learning,ml_definition
+explain ml,ml_definition
+
+what is python,python_definition
+define python,python_definition
+what is python programming,python_definition
+
+open google,open_google
+launch google,open_google
+start google,open_google
+open up google,open_google
+
+open youtube,open_youtube
+play youtube,open_youtube
+launch youtube,open_youtube
+start youtube,open_youtube
+
+open spotify,open_spotify
+play music on spotify,open_spotify
+launch spotify,open_spotify
+start spotify,open_spotify
+
+open netflix,open_netflix
+launch netflix,open_netflix
+start netflix,open_netflix
+watch netflix,open_netflix
+
+open discord,open_discord
+launch discord,open_discord
+start discord,open_discord
+
+what is the weather,weather
+is it raining outside,weather
+what is the temperature,weather
+do I need an umbrella today,weather
+weather forecast,weather
+
+search for,search
+look up,search
+google search,search
+find information about,search
+who is,search
+tell me about,search
+
+read the news,news
+what is the latest news,news
+news headlines,news
+what is happening in the world,news
+
+set a timer,timer
+start a countdown,timer
+timer for 5 minutes,timer
+
+wake me up at,alarm
+set an alarm,alarm
+create an alarm,alarm
+
+calculate,math
+solve this math problem,math
+what is 2 plus 2,math
+multiply,math
+divide,math
+what is 5 + 5,math
+what is 10 - 2,math
+
+increase volume,volume_up
+make it louder,volume_up
+turn up the volume,volume_up
+volume up,volume_up
+
+decrease volume,volume_down
+make it quieter,volume_down
+turn down the volume,volume_down
+volume down,volume_down
+
+mute volume,mute
+silence,mute
+turn off audio,mute
+
+pause music,media_pause
+stop playing,media_pause
+pause the video,media_pause
+
+resume music,media_play
+play the music,media_play
+continue playing,media_play
+
+turn on the lights,smart_light_on
+lights on,smart_light_on
+turn on the room light,smart_light_on
+
+turn off the lights,smart_light_off
+lights off,smart_light_off
+turn off the room light,smart_light_off
+
+tell me a story,story
+read me a bedtime story,story
+I want to hear a story,story
+
+tell me a fact,fact
+give me an interesting fact,fact
+did you know,fact
+tell me something interesting,fact
+share a random fact,fact
+
+you are awesome,compliment
+good bot,compliment
+you are very smart,compliment
+great job,compliment
+
+you are stupid,insult
+bad bot,insult
+you are useless,insult
+
+where am I,location
+what is my location,location
+what city am I in,location
+
+take a note,note
+write this down,note
+remember this,note
+create a new note,note

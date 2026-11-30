@@ -1,0 +1,153 @@
+:root {
+  --bg-color: #050914;
+  --panel-bg: rgba(13, 22, 39, 0.6);
+  --border-glow: rgba(0, 242, 254, 0.2);
+  --text-cyan: #00f2fe;
+  --text-white: #e0e6ed;
+  --text-muted: #6b7a90;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-white);
+  font-family: 'Inter', -apple-system, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.dashboard-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  width: 90vw;
+  max-width: 1000px;
+  height: 85vh;
+}
+
+/* --- LEFT COLUMN (Logo & Chat) --- */
+.left-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo-container {
+  margin-top: 20px;
+}
+
+.jrv-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid var(--text-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: var(--text-cyan);
+  box-shadow: 0 0 15px var(--border-glow), inset 0 0 15px var(--border-glow);
+}
+
+.chat-interface {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: var(--text-cyan);
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.jarvis-response {
+  background: var(--panel-bg);
+  border: 1px solid var(--border-glow);
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.command-input {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--text-muted);
+  padding: 15px 20px;
+  border-radius: 8px;
+  color: var(--text-white);
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.command-input:focus {
+  border-color: var(--text-cyan);
+  box-shadow: 0 0 10px var(--border-glow);
+}
+
+/* --- RIGHT COLUMN (Data Panels) --- */
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-top: 20px;
+}
+
+.time-display h1 {
+  font-size: 3.5rem;
+  margin: 0;
+  font-weight: 300;
+  text-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+.time-display p {
+  color: var(--text-cyan);
+  margin: 5px 0 0 0;
+  font-size: 1.1rem;
+}
+
+.data-card {
+  background: var(--panel-bg);
+  border: 1px solid var(--border-glow);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.data-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.cyan-text {
+  color: var(--text-cyan);
+}
+
+.news-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+.news-list li {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: #a0aec0;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
